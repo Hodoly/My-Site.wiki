@@ -1,1 +1,2 @@
-Welcome to the My-Site wiki!
+
+[ERD](https://github.com/Hodoly/My-Site/wiki/ERD)
