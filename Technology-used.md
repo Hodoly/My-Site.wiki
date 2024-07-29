@@ -1,1 +1,1 @@
-JAVA Spring-Boot Thymeleaf JPA javascript html css Google-Platform-Cloud
+사용기술 spring-boot, java, javascript, html, css, jquery, google cloud platform, thymeleaf, jqa, aws, ubuntu
